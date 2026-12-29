@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prathamesh Patil | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo">PP<span>.</span></a>
+    <button type="button" class="toggle" id="toggle" aria-label="Toggle menu" aria-controls="menu" aria-expanded="false">&#9776;</button>
+    <nav id="menu" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p class="hello">Hello, I'm Prathamesh Patil</p>
+        <h1>I turn ideas into <span>working web apps</span></h1>
+        <p class="summary">Computer Engineering student working across front-end, back-end and AI projects.</p>
+        <ul class="tags" aria-label="Skills">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li>
+          <li>Python</li><li>Django</li><li>SQL</li><li>Firebase</li>
+        </ul>
+        <a class="btn" href="https://github.com/Prathameshhhhhh14">View my GitHub</a>
+      </div>
+      <div class="photo">
+        <span aria-hidden="true">PP</span>
+        <img src="photo.jpg" alt="Prathamesh Patil" onerror="this.remove()">
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p class="intro">I'm a second-year student who learns by building. I take part in hackathons and technical clubs, and I report for the NGI Media Club, Collegetak.</p>
+
+      <div class="columns">
+        <div>
+          <h3>Education</h3>
+          <article class="card">
+            <h4>Second Year, Computer Engineering</h4>
+            <p>Navsahyadri Education Society's Group of Institutions</p>
+          </article>
+        </div>
+        <div>
+          <h3>Experience</h3>
+          <article class="card"><h4>Web Development Intern</h4><p>Prodigy InfoTech: landing page, stopwatch, tic-tac-toe and portfolio.</p></article>
+          <article class="card"><h4>Web Development Intern</h4><p>CodeAlpha: full-stack MERN project management tool.</p></article>
+          <article class="card"><h4>AI Intern</h4><p>CodSoft: hybrid recommender, face recognition and image captioning.</p></article>
+          <article class="card"><h4>Python Programming Intern</h4><p>Oasis Infobyte.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card"><h4>CineMatch</h4><p>Movie recommendation app using a hybrid recommender and the TMDB API.</p><p class="tech">Python, Streamlit, TF-IDF</p></article>
+        <article class="card"><h4>Aerosketch</h4><p>Air drawing web app controlled by hand gestures through the camera.</p><p class="tech">React, MediaPipe, WebGL</p></article>
+        <article class="card"><h4>Kaarigar</h4><p>Hackathon marketplace connecting informal workers with consumers. I led backend and database.</p><p class="tech">Firebase, Leaflet, Python</p></article>
+        <article class="card"><h4>Project Management Tool</h4><p>Kanban board with login, task assignment, comments and real-time updates.</p><p class="tech">MongoDB, Express, React, Node.js, Socket.io</p></article>
+        <article class="card"><h4>Stopwatch</h4><p>Start, pause, reset and lap times with keyboard shortcuts.</p><p class="tech">HTML, CSS, JavaScript</p><a class="link" href="https://github.com/Prathameshhhhhh14/PRODIGY_WD_02">View code<span class="sr"> for Stopwatch</span></a></article>
+        <article class="card"><h4>Tic-Tac-Toe</h4><p>Two-player mode and an unbeatable computer opponent using minimax.</p><p class="tech">HTML, CSS, JavaScript</p><a class="link" href="https://github.com/Prathameshhhhhh14/PRODIGY_WD_03">View code<span class="sr"> for Tic-Tac-Toe</span></a></article>
+      </div>
+
+      <h2 class="sub">Certifications</h2>
+      <ul class="certs">
+        <li>AI certification, UniAthena</li>
+        <li>SQL certification, HackerRank</li>
+        <li>React certification, HackerRank</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p class="intro">Want to work together or talk about a project? Find me on GitHub.</p>
+      <a class="btn" href="https://github.com/Prathameshhhhhh14">github.com/Prathameshhhhhh14</a>
+    </section>
+  </main>
+
+  <footer>Built by Prathamesh Patil</footer>
+  <script src="script.js"></script>
+</body>
+</html>
